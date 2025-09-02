@@ -1,0 +1,48 @@
+/* About section */
+.about-section {
+    display: flex;
+    flex-direction: row;
+    border: 2px solid green;
+    border-radius: 20px;
+    background-color: blanchedalmond;
+    margin: 20px;
+}
+
+.about-section .img {
+    padding: 20px;
+}
+
+.about-section .img img {
+    border-radius: 10px;
+}
+
+.about-section .para {
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: justify;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .about-section {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .about-section .para {
+        text-align: justify;
+        padding: 15px;
+    }
+
+    .about-section .img {
+        display: flex;
+        justify-content: center;
+        padding: 15px;
+    }
+
+    .about-section .img img {
+        max-width: 90%;
+    }
+}
